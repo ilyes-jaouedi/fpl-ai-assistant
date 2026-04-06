@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "fpl"
+version = "0.1.0"
+description = "An AI-powered Fantasy Premier League assistant using XGBoost predictions, linear programming optimization, and Google ADK."
+authors = ["Jaouedi Ilyes <ilyes.jaouedi@centralesupelec.fr>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+google-adk = "^1.14.1"
+requests = "^2.32.5"
+pandas = "^2.3.2"
+numpy = "^2.3.3"
+scikit-learn = "^1.7.2"
+xgboost = "^3.0.5"
+pulp = "^3.3.0"
+kagglehub = "^0.3.13"
+thefuzz = "^0.22.1"
+python-levenshtein = "^0.27.1"
+aiohttp = "^3.9.5"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
